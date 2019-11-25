@@ -14,7 +14,7 @@
     }
   ],
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "main": "./server.js",
   "repository": {
